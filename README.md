@@ -1,4 +1,4 @@
-# Atlas Trail
+# Trail Atlas
 
 A daily geography puzzle. You start from a known country and grow a connected trail of
 countries, one border at a time, until you find the hidden destination. Every guess unlocks
