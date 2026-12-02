@@ -1,8 +1,8 @@
 // Central configuration. Shared by build scripts, puzzle generator, validator and the app.
 
 /** The game's name: page title, header and share text all use this. */
-export const GAME_NAME = 'Atlas Trail';
-/** Optional public URL appended to shared results once the game is published (e.g. 'https://atlastrail.example'). */
+export const GAME_NAME = 'Trail Atlas';
+/** Optional public URL appended to shared results once the game is published (e.g. 'https://trailatlas.example'). */
 export const SHARE_URL = '';
 
 /** First puzzle date (America/Los_Angeles). Puzzle #1 is this day. */

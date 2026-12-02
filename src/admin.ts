@@ -150,7 +150,7 @@ function downloadCsv(rows: Row[]) {
     [r.created_at, r.player_id, r.puzzle_number, r.status, r.guesses, r.par, nm(r.start), nm(r.target), r.route.map(nm).join(' > ')].map(cell).join(',')));
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/csv' }));
-  a.download = 'atlas-trail-results.csv';
+  a.download = 'trail-atlas-results.csv';
   a.click();
   URL.revokeObjectURL(a.href);
 }
